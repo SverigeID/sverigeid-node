@@ -1,7 +1,7 @@
 {
   "name": "sverigeid",
-  "version": "0.0.1",
-  "description": "SverigeID client library (under development)",
+  "version": "0.0.2",
+  "description": "Unofficial SverigeID client library (under development). Not affiliated with or endorsed by Polismyndigheten (the Swedish Police Authority).",
   "main": "index.js",
   "license": "MIT"
 }
