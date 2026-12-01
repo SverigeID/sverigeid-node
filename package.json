@@ -1,0 +1,7 @@
+{
+  "name": "sverigeid",
+  "version": "0.0.1",
+  "description": "SverigeID client library (under development)",
+  "main": "index.js",
+  "license": "MIT"
+}
